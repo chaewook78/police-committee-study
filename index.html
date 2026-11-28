@@ -173,6 +173,184 @@ body{background:var(--card-paper)}
   .committeeBody{padding-left:13px;padding-right:13px}
 }
 
+
+/* --- Study note layout v4 --- */
+.tabs{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.studyHero{
+  padding:19px 17px 16px;border:1px solid #dce6f2;border-radius:18px;
+  background:linear-gradient(145deg,#f7faff 0%,#edf4ff 100%);
+  box-shadow:0 4px 16px rgba(30,65,110,.05);margin:0 0 13px
+}
+.studyEyebrow{font-size:10px;letter-spacing:.12em;font-weight:900;color:#3972b4;margin-bottom:8px}
+.studyHero h2{font-size:22px;line-height:1.3;margin:0 0 7px;color:#172944;letter-spacing:-.04em}
+.studyHero p{font-size:13px;line-height:1.55;color:#5e6f86;margin:0}
+.studySequence{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:14px}
+.studySequence span{font-size:11px;font-weight:850;color:#244f86;background:#fff;border:1px solid #d8e5f5;border-radius:8px;padding:6px 8px}
+.studySequence i{font-style:normal;color:#8ca2bd;font-size:11px}
+.studyNote{font-size:11px;line-height:1.55;color:#63748a;margin-top:12px;padding-top:10px;border-top:1px solid #dce7f5}
+.studyNote b{font-weight:900}
+.studyCompareDetails{border:1px solid #dce6f2;border-radius:15px;background:#fff;margin:0 0 19px;overflow:hidden}
+.studyCompareDetails>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 14px;font-size:14px;font-weight:900;color:#1c3556}
+.studyCompareDetails>summary::-webkit-details-marker{display:none}
+.studyCompareDetails>summary:after{content:"＋";font-size:17px;color:#3268a8}
+.studyCompareDetails[open]>summary:after{content:"－"}
+.studyCompareDetails>summary small{font-size:11px;font-weight:650;color:#75859a;text-align:right}
+.studyCompareGrid{display:grid;grid-template-columns:1fr;gap:9px;padding:0 11px 12px}
+.studyCompareBlock{border:1px solid #e2eaf4;border-radius:12px;background:#f8faff;padding:11px}
+.studyCompareBlock h4{font-size:13px;margin:0 0 8px;color:#214d83}
+.studyCompareItem{padding:9px 0;border-top:1px solid #e5ebf3}
+.studyCompareItem:first-of-type{border-top:0;padding-top:0}
+.studyCompareRule{font-size:12px;line-height:1.55;font-weight:850;color:#243b59}
+.studyCompareNames{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.studyCompareNames span{font-size:11px;line-height:1.4;color:#43546a;background:#fff;border:1px solid #e1e8f1;border-radius:7px;padding:4px 7px}
+.studySectionHeading{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:0 3px 10px}
+.studySectionHeading h3{font-size:18px;line-height:1.35;margin:0;color:#192e4a}
+.studySectionHeading p{font-size:12px;line-height:1.5;color:#728198;margin:4px 0 0}
+.studyCount{flex:0 0 auto;font-size:11px;font-weight:850;color:#285b96;background:#eaf2ff;border-radius:9px;padding:6px 9px}
+.studyFilters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:1px 1px 10px;margin-bottom:2px}
+.studyFilters::-webkit-scrollbar{display:none}
+.studyFilter{flex:0 0 auto;border:1px solid #dce5f0;background:#fff;color:#617187;border-radius:999px;padding:8px 11px;font-size:11px;font-weight:800;white-space:nowrap}
+.studyFilter.active{background:#1e5797;border-color:#1e5797;color:#fff}
+.studyNotesGrid{display:grid;grid-template-columns:1fr;gap:12px}
+.studyCommittee{background:#fff;border:1px solid #dce6f2;border-radius:16px;overflow:hidden;box-shadow:0 4px 14px rgba(28,57,94,.045)}
+.studyCommitteeHead{display:flex;align-items:center;gap:11px;padding:13px 13px 12px}
+.studyNo{display:flex;align-items:center;justify-content:center;flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:#1e5797;color:#fff;font-size:14px;font-weight:900}
+.studyTitle{font-size:15px;line-height:1.4;font-weight:900;color:#1a2d47;letter-spacing:-.025em}
+.studyMeta{font-size:11px;line-height:1.4;color:#77869a;margin-top:4px}
+.studyTag{flex:0 0 auto;font-size:10px;font-weight:800;color:#285b96;background:#eaf2ff;padding:5px 7px;border-radius:7px}
+.studyCore{padding:0 11px 11px}
+.studyGroup{border:1px solid #e3eaf3;border-radius:12px;margin-top:9px;overflow:hidden;background:#fbfcff}
+.studyGroupTitle{padding:8px 10px;background:#f0f5fc;color:#315f96;font-size:11px;font-weight:900}
+.studyRow{padding:10px 10px;border-top:1px solid #edf1f6}
+.studyRow:first-of-type{border-top:0}
+.studyRowLabel{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.studyRowLabel b{font-size:12px;color:#263e5c}
+.studyRowText{font-size:13px;line-height:1.75;color:#33445b;white-space:pre-line;overflow-wrap:anywhere}
+.studyRowText .sourceEm{font-weight:900}
+.studyModified{font-size:9px;font-weight:800;color:#956b19;background:#fff4d9;border-radius:5px;padding:3px 5px}
+.studyMore{border-top:1px solid #e8edf4;background:#f8faff}
+.studyMore>summary{cursor:pointer;list-style:none;padding:12px 13px;font-size:12px;font-weight:850;color:#345f92}
+.studyMore>summary::-webkit-details-marker{display:none}
+.studyMore>summary:after{content:"＋";float:right;color:#4b79ad;font-size:15px}
+.studyMore[open]>summary:after{content:"－"}
+.studyOtherRows{padding:0 10px 10px}
+.studyActions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:10px 11px 12px}
+.studyActionBtn{border:1px solid #cbd9eb;background:#fff;color:#24558f;border-radius:9px;padding:9px 11px;font-size:11px;font-weight:850;min-height:37px}
+.studyActionBtn.primary{background:#1f5797;border-color:#1f5797;color:#fff}
+.cardScope{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px;padding:10px 12px;background:#eef5ff;border:1px solid #d7e5f8;border-radius:11px}
+.cardScope span{font-size:12px;font-weight:850;color:#234e82;line-height:1.4}
+.scopeClear{flex:0 0 auto;border:0;background:#fff;color:#315f96;border-radius:8px;padding:7px 9px;font-size:10px;font-weight:850}
+@media(min-width:760px){
+ .studyNotesGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .studyCompareGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .studyHero{padding:22px}
+}
+@media(max-width:680px){
+ .studyHero h2{font-size:21px}
+ .studySequence{gap:4px}
+ .studySequence span{font-size:10px;padding:6px 7px}
+ .studyCompareDetails>summary{padding:13px 12px}
+ .studyCompareDetails>summary small{font-size:10px}
+ .studyCommitteeHead{padding:12px}
+ .studyTitle{font-size:14px}
+ .studyRowText{font-size:13px;line-height:1.78}
+ .studyActions{padding:9px 10px 11px}
+ .studyActionBtn{font-size:10px;padding:8px 9px}
+}
+
+
+/* --- v5: evidence-based study flow, group learning and spaced review --- */
+.learnHero{
+ padding:18px 15px 15px;border-radius:18px;border:1px solid #d8e5f5;
+ background:linear-gradient(145deg,#f5f9ff,#eaf2fd);margin-bottom:12px;
+ box-shadow:0 4px 16px rgba(26,62,108,.05)
+}
+.learnEyebrow{font-size:10px;letter-spacing:.13em;font-weight:900;color:#3269a8;margin-bottom:7px}
+.learnHero h2{font-size:22px;line-height:1.3;letter-spacing:-.04em;color:#172e4c;margin:0 0 6px}
+.learnHero p{font-size:12px;line-height:1.6;color:#61738b;margin:0}
+.learnSteps{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:15px}
+.learnSteps>div{display:flex;align-items:center;gap:5px;min-width:0}
+.learnSteps b{width:22px;height:22px;flex:0 0 22px;display:flex;align-items:center;justify-content:center;border-radius:7px;background:#245b98;color:white;font-size:11px}
+.learnSteps span{font-size:10px;font-weight:850;color:#294e7a;white-space:nowrap}
+.learnSteps i{font-style:normal;color:#9bb0c9;font-size:14px}
+.learnFive{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;margin-top:13px;padding-bottom:1px}
+.learnFive::-webkit-scrollbar{display:none}
+.learnFive span{flex:0 0 auto;padding:6px 8px;border-radius:8px;background:#fff;border:1px solid #dce7f5;color:#315f96;font-size:10px;font-weight:850}
+.reviewDashboard{border:1px solid #dce6f2;border-radius:15px;background:#fff;padding:13px;margin-bottom:19px}
+.reviewTop{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.reviewTop strong{font-size:14px;color:#1e3553}
+.reviewCount{font-size:11px;font-weight:900;color:#fff;background:#285f9d;border-radius:8px;padding:5px 8px}
+.reviewIntro{font-size:11px;line-height:1.55;color:#6e7f94;margin:6px 0 9px}
+.reviewQueue{display:grid;gap:7px}
+.reviewQueueItem{display:flex;align-items:center;gap:8px;padding:9px;border-radius:10px;background:#f5f8fd;border:1px solid #e3ebf5}
+.reviewQueueItem>div{flex:1;min-width:0}
+.reviewQueueName{font-size:12px;font-weight:850;color:#243c5b}
+.reviewQueueMeta{font-size:10px;color:#75859a;margin-top:3px}
+.reviewStart{flex:0 0 auto;border:0;border-radius:8px;background:#245b98;color:#fff;padding:8px 10px;font-size:10px;font-weight:850}
+.reviewEmpty{font-size:11px;line-height:1.6;color:#697b91;background:#f5f8fc;border-radius:10px;padding:10px}
+.reviewNext{font-size:10px;color:#63758b;margin-top:8px}
+.learnSectionHead{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:0 2px 10px}
+.learnSectionHead h3{font-size:17px;line-height:1.35;color:#192f4b;margin:0}
+.learnSectionHead p{font-size:11px;line-height:1.5;color:#748399;margin:4px 0 0}
+.learnCount{flex:0 0 auto;border-radius:8px;background:#eaf2ff;color:#285c97;padding:6px 8px;font-size:10px;font-weight:900}
+.learnGroupGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:20px}
+.learnGroup{border:1px solid #dce6f2;background:#fff;border-radius:13px;padding:11px 10px;text-align:left;min-width:0;box-shadow:0 2px 8px rgba(28,58,95,.035)}
+.learnGroup.active{border:2px solid #2b65a4;background:#f2f7ff;padding:10px 9px}
+.learnGroupTop{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.learnGroupTitle{font-size:12px;line-height:1.4;font-weight:900;color:#203b5e}
+.learnGroupCount{font-size:10px;font-weight:900;color:#2b5f98;background:#eaf2ff;padding:4px 6px;border-radius:7px;white-space:nowrap}
+.learnGroupNames{font-size:10px;line-height:1.5;color:#758399;margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:30px}
+.learnGroupProgress{height:4px;border-radius:99px;background:#edf1f6;overflow:hidden;margin-top:8px}
+.learnGroupProgress span{display:block;height:100%;background:#3979bd;border-radius:99px}
+.learnCommitteeList{display:grid;gap:10px}
+.learnCommittee{border:1px solid #dce6f2;border-radius:15px;background:#fff;overflow:hidden;box-shadow:0 3px 12px rgba(26,58,97,.04)}
+.learnCommittee>details>summary{list-style:none;cursor:pointer;padding:13px 12px;display:flex;align-items:center;gap:10px}
+.learnCommittee>details>summary::-webkit-details-marker{display:none}
+.learnCommittee>details>summary:after{content:"＋";font-size:16px;color:#4775a9;margin-left:auto}
+.learnCommittee>details[open]>summary:after{content:"－"}
+.learnCommitteeNo{width:34px;height:34px;flex:0 0 34px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:#245b98;color:white;font-size:13px;font-weight:900}
+.learnCommitteeTitle{font-size:13px;line-height:1.4;font-weight:900;color:#1b304d}
+.learnCommitteeMeta{font-size:10px;line-height:1.4;color:#7b899c;margin-top:4px}
+.learnCommitteeState{display:block;font-size:9px;font-weight:850;color:#34669d;margin-top:4px}
+.learnBody{padding:0 10px 11px}
+.learnMethod{font-size:10px;line-height:1.5;color:#6a7b91;background:#f5f8fc;border-radius:9px;padding:8px 9px;margin:0 0 8px}
+.learnFiveSections{display:grid;gap:7px}
+.learnFiveSection{border:1px solid #e2eaf3;border-radius:11px;overflow:hidden;background:#fff}
+.learnFiveTitle{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:9px;background:#f0f5fc;color:#2a578c}
+.learnFiveTitle::-webkit-details-marker{display:none}
+.learnFiveTitle b{display:flex;align-items:center;justify-content:center;width:22px;height:22px;flex:0 0 22px;border-radius:6px;background:#dceaff;color:#245b98;font-size:10px}
+.learnFiveTitle>span{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.learnFiveTitle strong{font-size:11px;line-height:1.35}
+.learnFiveTitle small{font-size:10px;line-height:1.45;color:#617792;font-weight:650}
+.learnFiveTitle em{font-size:9px;white-space:nowrap;font-style:normal;font-weight:900;color:#315f96;background:#fff;border:1px solid #dbe7f5;border-radius:7px;padding:5px 6px}
+.learnFiveSection[open] .learnFiveTitle em{color:#fff;background:#245b98;border-color:#245b98}
+.learnFiveContent{padding:1px 9px 7px}
+.learnSourceRow{padding:8px 0;border-top:1px solid #edf1f6}
+.learnSourceRow:first-child{border-top:0}
+.learnSourceLabel{font-size:10px;font-weight:900;color:#536984;margin-bottom:4px}
+.learnSourceText{font-size:12px;line-height:1.72;color:#2e4058;white-space:pre-line;overflow-wrap:anywhere}
+.learnSourceText .sourceEm{color:#174f9b;font-weight:900}
+.learnNoData{font-size:10px;line-height:1.55;color:#8b98a8;padding:8px 0}
+.learnCommitteeActions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.learnAction{border:1px solid #cbd9eb;background:#fff;color:#24558f;border-radius:9px;padding:9px 10px;font-size:10px;font-weight:900;min-height:36px}
+.learnAction.primary{background:#245b98;border-color:#245b98;color:#fff}
+.reviewRoundAction{margin-top:12px;padding:11px;border:1px solid #d7e5f5;border-radius:12px;background:#f4f8fe;text-align:center}
+.reviewRoundButton{width:100%;border:0;border-radius:9px;background:#245b98;color:#fff;padding:12px 10px;font-size:12px;font-weight:900}
+.reviewRoundHint{font-size:10px;line-height:1.5;color:#60758e;margin-top:7px}
+@media(max-width:390px){
+ .learnSteps{gap:2px}
+ .learnSteps span{font-size:9px}
+ .learnSteps i{font-size:12px}
+ .learnGroup{padding:10px 8px}
+ .learnGroupTitle{font-size:11px}
+}
+@media(min-width:760px){
+ .learnGroupGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .learnCommitteeList{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .reviewQueue{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
 </style>
 </head>
 <body>
@@ -184,7 +362,8 @@ body{background:var(--card-paper)}
 </header>
 <div class="sticky">
  <nav class="tabs" id="tabs">
-  <button class="tab active" data-tab="summary">전체 정리</button>
+  <button class="tab active" data-tab="study">학습 시작</button>
+  <button class="tab" data-tab="summary">전체 내용</button>
   <button class="tab" data-tab="cards">암기 카드</button>
   <button class="tab" data-tab="quiz">퀴즈</button>
   <button class="tab" data-tab="compare">비교 암기</button>
@@ -193,18 +372,53 @@ body{background:var(--card-paper)}
  <div class="searchWrap" id="searchWrap"><input class="search" id="search" placeholder="위원회 이름 또는 내용 검색"></div>
 </div>
 <main class="main">
- <section id="summaryView">
+ <section id="studyView">
+  <div class="learnHero">
+   <div class="learnEyebrow">POLICE STUDY · ACTIVE RECALL</div>
+   <h2>위원회 암기 학습실</h2>
+   <p>한 번에 하나의 그룹만 공부합니다. 위원회마다 같은 5가지 질문으로 기억의 틀을 만드세요.</p>
+   <div class="learnSteps">
+    <div><b>1</b><span>그룹 선택</span></div><i>›</i>
+    <div><b>2</b><span>5가지 핵심 확인</span></div><i>›</i>
+    <div><b>3</b><span>가리고 회상</span></div><i>›</i>
+    <div><b>4</b><span>간격 복습</span></div>
+   </div>
+   <div class="learnFive">
+    <span>① 설치·소속</span><span>② 구성·임명</span><span>③ 임기</span><span>④ 회의·의결</span><span>⑤ 권한·기타</span>
+   </div>
+  </div>
+
+  <section class="reviewDashboard" id="reviewDashboard"></section>
+
+  <div class="learnSectionHead">
+   <div><h3>1단계 · 성격별 6개 그룹</h3><p>비슷한 위원회를 묶어서 한 그룹씩 학습합니다.</p></div>
+   <span class="learnCount">총 25개</span>
+  </div>
+  <div class="learnGroupGrid" id="studyGroupGrid"></div>
+
+  <div class="learnSectionHead selectedGroupHead">
+   <div><h3>2단계 · 위원회별 5가지 핵심</h3><p id="selectedGroupDescription">선택한 그룹의 위원회를 순서대로 공부하세요.</p></div>
+   <span class="learnCount" id="studyCount">5개</span>
+  </div>
+  <div class="learnCommitteeList" id="studyNotesGrid"></div>
+ </section>
+ <section id="summaryView" class="hide">
   <div class="sectionHead"><div><h2>위원회 전체 정리</h2><p id="resultCount">25개 위원회 · 원문 페이지별 구성 · <span class="sourceEm">파란색 굵은 글씨 = 교재 강조</span></p></div><span class="pill blue">원문 중심</span></div>
   <div class="grid" id="committeeGrid"></div>
  </section>
  <section id="cardsView" class="hide">
   <div class="sectionHead"><div><h2>암기 카드</h2><p>질문을 먼저 떠올린 뒤 정답을 확인하세요.</p></div><span class="cardCounter" id="cardCounter"></span></div>
-  <div class="modeBar"><button class="modeBtn active" data-cardfilter="all">전체 카드</button><button class="modeBtn" data-cardfilter="unknown">다시 볼 카드</button><button class="modeBtn" data-cardfilter="known">암기 완료</button><button class="modeBtn" data-cardfilter="modified">수정 반영 카드</button></div>
+  <div class="cardScope hide" id="cardScope"><span id="cardScopeLabel"></span><button class="scopeClear" id="clearCardScope">전체 위원회 카드 보기</button></div>
+  <div class="modeBar"><button class="modeBtn active" data-cardfilter="all">전체 카드</button><button class="modeBtn" data-cardfilter="numbers">숫자·기간</button><button class="modeBtn" data-cardfilter="unknown">다시 볼 카드</button><button class="modeBtn" data-cardfilter="known">암기 완료</button><button class="modeBtn" data-cardfilter="modified">수정 반영 카드</button></div>
   <div class="panel">
    <div class="quizMeta"><span id="cardCommittee"></span><span id="cardPage"></span></div>
    <div class="flashCard" id="flashCard"><div class="small">QUESTION</div><div class="front" id="cardFront"></div><div class="back hide" id="cardBack"></div><div class="hint" id="cardHint">카드를 누르거나 정답 확인을 누르세요.</div></div>
    <div class="actions"><button class="btn secondary" id="prevCard">이전</button><button class="btn primary" id="revealCard">정답 확인</button><button class="btn secondary" id="nextCard">다음</button></div>
    <div class="actions"><button class="btn success" id="knownCard">암기 완료</button><button class="btn danger" id="unknownCard">다시 보기</button></div><div id="cardSource" style="text-align:center;margin-top:10px"></div>
+   <div id="reviewRoundAction" class="reviewRoundAction hide">
+    <button class="reviewRoundButton" id="completeReviewRound">이번 회독 완료 · 다음 복습 예약</button>
+    <div class="reviewRoundHint" id="reviewRoundHint">암기카드를 확인한 뒤 회독을 완료하면 복습일정이 저장됩니다.</div>
+   </div>
   </div>
  </section>
  <section id="quizView" class="hide">
@@ -257,6 +471,171 @@ function formatFact(value){
   return `<p class="factParagraph">${formatEmphasis(t)}</p>`;
  }).join('');
 }
+
+
+const STUDY_GROUPS=[
+ '경찰 내부 위원회',
+ '국가·독립 위원회',
+ '지방 위원회',
+ '소청·징계·승진',
+ '고충·보상·정보',
+ '감찰·감사 위원회'
+];
+const STUDY_SECTIONS=[
+ {id:'install',title:'설치·소속·성격',question:'어디에 설치하고, 어떤 성격의 기구인가?'},
+ {id:'composition',title:'구성·자격·임명',question:'몇 명으로 구성하고, 누가 어떤 자격으로 임명·위촉되는가?'},
+ {id:'tenure',title:'임기·신분보장',question:'임기는 몇 년이며, 연임·면직 제한은 무엇인가?'},
+ {id:'meeting',title:'회의·의결·운영',question:'누가 소집하고, 출석·찬성 기준은 무엇인가?'},
+ {id:'other',title:'권한·결격사유·기타',question:'심의사항, 결격사유, 예외 규정은 무엇인가?'}
+];
+let studyCategory='경찰 내부 위원회';
+let cardCommitteeFilter='';
+const REVIEW_STORE='policeCommitteeReview_v1';
+let reviewProgress={};
+try{reviewProgress=JSON.parse(localStorage.getItem(REVIEW_STORE)||'{}')||{}}catch(e){}
+const REVIEW_INTERVALS=[1,3,7,14,30];
+
+function localDateKey(date=new Date()){
+ return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;
+}
+function addReviewDays(dateKey,days){
+ const d=new Date(dateKey+'T12:00:00');
+ d.setDate(d.getDate()+days);
+ return localDateKey(d);
+}
+function dateShort(dateKey){
+ if(!dateKey)return '';
+ const [y,m,d]=dateKey.split('-');
+ return `${Number(m)}/${Number(d)}`;
+}
+function saveReviewProgress(){
+ localStorage.setItem(REVIEW_STORE,JSON.stringify(reviewProgress));
+}
+function reviewState(name){
+ return reviewProgress[name]||{stage:0,due:null,last:null};
+}
+function sectionForRow(row){
+ const label=String(row[0]||'').replace(/\s/g,'');
+ const text=String(row[1]||'');
+ if(/임기/.test(label))return 'tenure';
+ if(/신분보장|면직/.test(label))return 'tenure';
+ if(/심의·의결사무|심의사항|심의사항|심의·의결사항/.test(label))return 'other';
+ if(/의결|회의|간사|운영|재의요구/.test(label))return 'meeting';
+ if(/설치|의의|근거|소속|성격|목적/.test(label))return 'install';
+ if(/구성|위원장|위원자격|위원임명|임명|위촉|당연직|추천|공무원위원|민간위원/.test(label))return 'composition';
+ if(/설치|소속|근거|대상:/.test(text))return 'install';
+ if(/구성|임명|위촉|자격/.test(text))return 'composition';
+ return 'other';
+}
+function sourceRowHTML(row){
+ return `<div class="learnSourceRow">
+  <div class="learnSourceLabel">${esc(row[0])}${row[2]==='수정 반영'?' · 수정 반영':''}</div>
+  <div class="learnSourceText">${formatEmphasis(row[1])}</div>
+ </div>`;
+}
+function renderStudyGroups(){
+ const groups=STUDY_GROUPS.map(name=>{
+  const members=DATA.committees.filter(c=>c.category===name);
+  const studied=members.filter(c=>reviewState(c.name).stage>0).length;
+  const pct=members.length?Math.round(studied/members.length*100):0;
+  return {name,members,studied,pct};
+ });
+ $('#studyGroupGrid').innerHTML=groups.map(g=>`
+  <button class="learnGroup ${studyCategory===g.name?'active':''}" data-study-group="${esc(g.name)}">
+   <div class="learnGroupTop"><span class="learnGroupTitle">${esc(g.name)}</span><span class="learnGroupCount">${g.members.length}개</span></div>
+   <div class="learnGroupNames">${g.members.map(c=>c.name).join(' · ')}</div>
+   <div class="learnGroupProgress"><span style="width:${g.pct}%"></span></div>
+   <div class="learnGroupNames">${g.studied}/${g.members.length}개 위원회 복습 일정 등록</div>
+  </button>`).join('');
+}
+function renderReviewDashboard(){
+ const today=localDateKey();
+ const due=DATA.committees.filter(c=>{
+  const s=reviewState(c.name);
+  return s.due && s.due<=today;
+ }).sort((a,b)=>reviewState(a.name).due.localeCompare(reviewState(b.name).due));
+ const upcoming=DATA.committees.filter(c=>{
+  const s=reviewState(c.name);
+  return s.due && s.due>today;
+ }).sort((a,b)=>reviewState(a.name).due.localeCompare(reviewState(b.name).due));
+ const done=DATA.committees.filter(c=>reviewState(c.name).stage>0).length;
+ let body='';
+ if(due.length){
+  body=`<div class="reviewIntro">복습 날짜가 된 위원회입니다. 한 번에 하나씩 암기카드로 확인하세요.</div>
+   <div class="reviewQueue">${due.map(c=>`<div class="reviewQueueItem"><div><div class="reviewQueueName">${esc(c.name)}</div><div class="reviewQueueMeta">${esc(c.category)} · ${reviewState(c.name).stage}회 복습 진행</div></div><button class="reviewStart" data-review-committee="${esc(c.name)}">복습 시작</button></div>`).join('')}</div>`;
+ }else if(upcoming.length){
+  body=`<div class="reviewEmpty">오늘 복습할 위원회는 없습니다. 다음 복습 예정은 <b>${esc(upcoming[0].name)}</b> · ${dateShort(reviewState(upcoming[0].name).due)}입니다.</div>`;
+ }else{
+  body=`<div class="reviewEmpty">아직 복습 일정이 없습니다. 그룹을 선택해 공부한 뒤 암기카드 화면에서 <b>이번 회독 완료</b>를 누르면 1일 → 3일 → 7일 → 14일 → 30일 간격으로 복습 일정이 저장됩니다.</div>`;
+ }
+ $('#reviewDashboard').innerHTML=`<div class="reviewTop"><strong>4단계 · 간격 반복 복습</strong><span class="reviewCount">오늘 ${due.length}개 복습</span></div>
+  <div class="reviewIntro">복습 일정 등록 ${done}/25개 위원회 · 암기카드에서 '다시 볼 카드'도 함께 확인하세요.</div>${body}`;
+}
+function renderStudyNotes(){
+ const q=$('#search').value.trim().toLowerCase();
+ const filtered=DATA.committees.filter(c=>
+  (studyCategory==='전체'||c.category===studyCategory) &&
+  (c.name+' '+c.category+' '+c.rows.map(r=>r[0]+' '+r[1]).join(' ')).toLowerCase().includes(q)
+ );
+ const groupTotal=DATA.committees.filter(c=>studyCategory==='전체'||c.category===studyCategory).length;
+ $('#studyCount').textContent=`${filtered.length}/${groupTotal}개`;
+ $('#selectedGroupDescription').textContent=`${studyCategory} · 위원회마다 5가지 질문으로 확인합니다.`;
+ renderStudyGroups();
+ $('#studyNotesGrid').innerHTML=filtered.map(c=>{
+  const buckets={install:[],composition:[],tenure:[],meeting:[],other:[]};
+  c.rows.forEach(row=>buckets[sectionForRow(row)].push(row));
+  const state=reviewState(c.name);
+  const status=state.stage>0
+   ? `${state.stage}회 복습 진행 · 다음 복습 ${dateShort(state.due)}`
+   : '아직 회독 기록 없음';
+  const sections=STUDY_SECTIONS.map((s,i)=>{
+   const rows=buckets[s.id];
+   return `<details class="learnFiveSection">
+    <summary class="learnFiveTitle">
+     <b>${i+1}</b>
+     <span><strong>${s.title}</strong><small>${s.question}</small></span>
+     <em>답 확인</em>
+    </summary>
+    <div class="learnFiveContent">
+     ${rows.length?rows.map(sourceRowHTML).join(''):'<div class="learnNoData">이 항목은 교재 정리에서 별도 항목으로 제시되지 않았습니다. 다른 항목에 포함된 관련 내용은 원문 항목을 따릅니다.</div>'}
+    </div>
+   </details>`;
+  }).join('');
+  const flashCount=DATA.flashcards.filter(f=>f.committee===c.name).length;
+  return `<article class="learnCommittee">
+   <details>
+    <summary>
+     <span class="learnCommitteeNo">${c.no}</span>
+     <span style="flex:1;min-width:0">
+      <span class="learnCommitteeTitle">${esc(c.name)}</span>
+      <span class="learnCommitteeMeta">${esc(c.category)} · 교재 p.${esc(c.page)} · 암기카드 ${flashCount}개</span>
+      <span class="learnCommitteeState">${esc(status)}</span>
+     </span>
+    </summary>
+    <div class="learnBody">
+     <div class="learnMethod"><b>공부 순서:</b> 각 질문에 먼저 답해보세요. 기억이 나지 않을 때만 ‘답 확인’을 누르세요. 파란색 굵은 글씨는 교재의 기존 강조 표시입니다.</div>
+     <div class="learnFiveSections">${sections}</div>
+     <div class="learnCommitteeActions">
+      <button class="learnAction primary" data-study-card="${esc(c.name)}">5단계 확인 후 암기카드 풀기</button>
+      <button class="learnAction" data-source="${esc(c.page)}">교재 p.${esc(c.page)} 원문</button>
+     </div>
+    </div>
+   </details>
+  </article>`;
+ }).join('')||'<div class="empty">검색 결과가 없습니다.</div>';
+}
+function renderStudyComparisons(){
+ const blocks=[
+  {title:'위원 임기',items:DATA.tenure.map(g=>({rule:g.term,items:g.items}))},
+  {title:'의결 기준',items:DATA.quorum.map(g=>({rule:g.rule,items:g.items}))},
+  {title:'근거 법령',items:DATA.rules.map(g=>({rule:g.rule,items:g.items}))}
+ ];
+ $('#studyCompareGrid').innerHTML=blocks.map(block=>`
+  <section class="studyCompareBlock"><h4>${esc(block.title)}</h4>
+   ${block.items.map(item=>`<div class="studyCompareItem"><div class="studyCompareRule">${formatEmphasis(item.rule)}</div><div class="studyCompareNames">${item.items.map(name=>`<span>${formatEmphasis(name)}</span>`).join('')}</div></div>`).join('')}
+  </section>`).join('');
+}
+
 function renderSummary(){
  let q=$('#search').value.trim().toLowerCase();
  let arr=DATA.committees.filter(c=>(c.name+' '+c.category+' '+c.rows.map(r=>r[0]+' '+r[1]).join(' ')).toLowerCase().includes(q));
@@ -287,8 +666,31 @@ function renderSummary(){
   </article>`).join('')||'<div class="empty">검색 결과가 없습니다.</div>';
 }
 let cardFilter='all', cardList=DATA.flashcards, cardIndex=0, cardRevealed=false;
-function setCardList(){cardList=DATA.flashcards.filter(c=>cardFilter==='all'||(cardFilter==='known'?saved.known.includes(c.id):cardFilter==='unknown'?!saved.known.includes(c.id):cardFilter==='modified'?c.modified:false));if(!cardList.length)cardIndex=0;else cardIndex=Math.min(cardIndex,cardList.length-1);renderCard()}
-function renderCard(){let c=cardList[cardIndex];$('#cardCounter').textContent=cardList.length?`${cardIndex+1} / ${cardList.length}`:'0 / 0';$('#cardCommittee').textContent=c?c.committee:'표시할 카드가 없습니다';$('#cardPage').textContent=c?`교재 p.${c.page}`:'';$('#cardFront').innerHTML=c?formatEmphasis(c.front):'현재 필터에 해당하는 카드가 없습니다.';$('#cardBack').innerHTML=c?formatEmphasis(c.back):'';$('#cardBack').classList.toggle('hide',!cardRevealed);$('#cardSource').innerHTML=c?sourceButton(c.page):'';$('#cardHint').textContent=c?(cardRevealed?'정답을 확인했습니다.':'카드를 누르거나 정답 확인을 누르세요.'):'전체 카드에서 다른 항목을 선택하세요.';$('#revealCard').disabled=!c;$('#knownCard').disabled=!c;$('#unknownCard').disabled=!c;$('#prevCard').disabled=cardIndex<=0;$('#nextCard').disabled=cardIndex>=cardList.length-1;}
+
+function reviewStatusText(name){
+ const s=reviewState(name);
+ if(!s.stage)return '이번 위원회의 카드를 확인한 뒤 아래 버튼을 누르면 내일 1차 복습 일정이 저장됩니다.';
+ if(s.due)return `${s.stage}회 복습을 등록했습니다. 다음 복습 예정일: ${dateShort(s.due)} · 간격: 1일 → 3일 → 7일 → 14일 → 30일`;
+ return `${s.stage}회 복습 진행 중입니다.`;
+}
+function completeReviewRound(){
+ if(!cardCommitteeFilter)return;
+ const name=cardCommitteeFilter;
+ const today=localDateKey();
+ const old=reviewState(name);
+ const interval=REVIEW_INTERVALS[Math.min(old.stage,REVIEW_INTERVALS.length-1)];
+ const stage=Math.min(old.stage+1,REVIEW_INTERVALS.length);
+ reviewProgress[name]={stage,last:today,due:addReviewDays(today,interval)};
+ saveReviewProgress();
+ renderReviewDashboard();
+ renderStudyNotes();
+ renderCard();
+ $('#reviewRoundHint').textContent=`${stage}회독 완료 · ${interval}일 후(${dateShort(reviewProgress[name].due)}) 다시 복습하세요.`;
+}
+
+function isNumberCard(c){return /(\d|[①-⑳]|과반수|분의|연임|임기|이상|이하|이내|초과|미만)/.test(c.front+' '+c.back)}
+function setCardList(){cardList=DATA.flashcards.filter(c=>(!cardCommitteeFilter||c.committee===cardCommitteeFilter)&&(cardFilter==='all'||(cardFilter==='known'?saved.known.includes(c.id):cardFilter==='unknown'?!saved.known.includes(c.id):cardFilter==='modified'?c.modified:cardFilter==='numbers'?isNumberCard(c):false)));if(!cardList.length)cardIndex=0;else cardIndex=Math.min(cardIndex,cardList.length-1);renderCard()}
+function renderCard(){let c=cardList[cardIndex];$('#reviewRoundAction').classList.toggle('hide',!cardCommitteeFilter);$('#reviewRoundHint').textContent=cardCommitteeFilter?reviewStatusText(cardCommitteeFilter):'암기카드를 확인한 뒤 회독을 완료하면 복습일정이 저장됩니다.';$('#cardScope').classList.toggle('hide',!cardCommitteeFilter);$('#cardScopeLabel').textContent=cardCommitteeFilter?`${cardCommitteeFilter} 집중 암기`:'';$('#cardCounter').textContent=cardList.length?`${cardIndex+1} / ${cardList.length}`:'0 / 0';$('#cardCommittee').textContent=c?c.committee:'표시할 카드가 없습니다';$('#cardPage').textContent=c?`교재 p.${c.page}`:'';$('#cardFront').innerHTML=c?formatEmphasis(c.front):'현재 필터에 해당하는 카드가 없습니다.';$('#cardBack').innerHTML=c?formatEmphasis(c.back):'';$('#cardBack').classList.toggle('hide',!cardRevealed);$('#cardSource').innerHTML=c?sourceButton(c.page):'';$('#cardHint').textContent=c?(cardRevealed?'정답을 확인했습니다.':'카드를 누르거나 정답 확인을 누르세요.'):'전체 카드에서 다른 항목을 선택하세요.';$('#revealCard').disabled=!c;$('#knownCard').disabled=!c;$('#unknownCard').disabled=!c;$('#prevCard').disabled=cardIndex<=0;$('#nextCard').disabled=cardIndex>=cardList.length-1;}
 function reveal(){if(!cardList[cardIndex])return;cardRevealed=!cardRevealed;renderCard()}
 function moveCard(d){cardIndex=Math.max(0,Math.min(cardList.length-1,cardIndex+d));cardRevealed=false;renderCard()}
 function markCard(known){let c=cardList[cardIndex];if(!c)return;saved.known=saved.known.filter(x=>x!==c.id);if(known)saved.known.push(c.id);persist();if(cardFilter==='known'||cardFilter==='unknown')setCardList();else{renderCard();}}
@@ -308,19 +710,56 @@ const changes=[
  ['p.27','특정중대범죄 신상정보 공개심의위원회 · 설치·운영','검찰총장, 중대범죄수사청장 및 경찰청장으로 설치·운영 주체 수정.']
 ];
 function renderChanges(){$('#changeList').innerHTML=changes.map((c,i)=>`<div class="correction"><div style="display:flex;justify-content:space-between;gap:8px"><b>${i+1}. ${esc(c[1])}</b><span class="pill gold">${esc(c[0])}</span></div><p>${esc(c[2])}</p></div>`).join('')}
-function showTab(tab){$$('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));['summary','cards','quiz','compare','changes'].forEach(x=>$('#'+x+'View').classList.toggle('hide',x!==tab));$('#searchWrap').classList.toggle('hide',tab!=='summary');}
+function showTab(tab){$$('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));['study','summary','cards','quiz','compare','changes'].forEach(x=>$('#'+x+'View').classList.toggle('hide',x!==tab));$('#searchWrap').classList.toggle('hide',!(tab==='study'||tab==='summary'));}
 $('#tabs').addEventListener('click',e=>{let b=e.target.closest('[data-tab]');if(!b)return;showTab(b.dataset.tab)});
-$('#search').addEventListener('input',renderSummary);
+$('#search').addEventListener('input',()=>{if($('#search').value.trim())studyCategory='전체';else if(!STUDY_GROUPS.includes(studyCategory))studyCategory='경찰 내부 위원회';renderSummary();renderStudyNotes()});
 function toggleCommittee(head){const body=$('#body-'+head.dataset.toggle);if(!body)return;const opened=body.classList.toggle('hide')===false;head.setAttribute('aria-expanded',String(opened));const label=head.querySelector('.openText');if(label)label.textContent=opened?'접기':'내용 보기'}
+
+
+$('#studyGroupGrid').addEventListener('click',e=>{
+ const b=e.target.closest('[data-study-group]');
+ if(!b)return;
+ studyCategory=b.dataset.studyGroup;
+ renderStudyNotes();
+});
+$('#reviewDashboard').addEventListener('click',e=>{
+ const b=e.target.closest('[data-review-committee]');
+ if(!b)return;
+ cardCommitteeFilter=b.dataset.reviewCommittee;
+ cardFilter='all';
+ $$('[data-cardfilter]').forEach(x=>x.classList.toggle('active',x.dataset.cardfilter==='all'));
+ setCardList();
+ showTab('cards');
+ window.scrollTo({top:0,behavior:'smooth'});
+});
+$('#studyNotesGrid').addEventListener('click',e=>{
+ const source=e.target.closest('[data-source]');
+ if(source){openSource(source.dataset.source);return}
+ const card=e.target.closest('[data-study-card]');
+ if(card){
+  cardCommitteeFilter=card.dataset.studyCard;
+  cardFilter='all';
+  $$('[data-cardfilter]').forEach(x=>x.classList.toggle('active',x.dataset.cardfilter==='all'));
+  setCardList();
+  showTab('cards');
+  window.scrollTo({top:0,behavior:'smooth'});
+ }
+});
+$('#clearCardScope').addEventListener('click',()=>{
+ cardCommitteeFilter='';
+ setCardList();
+});
+
 $('#committeeGrid').addEventListener('click',e=>{let s=e.target.closest('[data-source]');if(s){openSource(s.dataset.source);return}let h=e.target.closest('[data-toggle]');if(h)toggleCommittee(h)});
 $('#committeeGrid').addEventListener('keydown',e=>{let h=e.target.closest('[data-toggle]');if(h&&(e.key==='Enter'||e.key===' ')){e.preventDefault();toggleCommittee(h)}});$('#cardsView').addEventListener('click',e=>{let s=e.target.closest('[data-source]');if(s)openSource(s.dataset.source)});
-$$('[data-cardfilter]').forEach(b=>b.addEventListener('click',()=>{cardFilter=b.dataset.cardfilter;$$('[data-cardfilter]').forEach(x=>x.classList.toggle('active',x===b));setCardList()}));
+$$('[data-cardfilter]').forEach(b=>b.addEventListener('click',()=>{cardFilter=b.dataset.cardfilter;if(cardFilter==='all')cardCommitteeFilter='';$$('[data-cardfilter]').forEach(x=>x.classList.toggle('active',x===b));setCardList()}));
 $('#flashCard').addEventListener('click',reveal);$('#revealCard').addEventListener('click',reveal);$('#prevCard').addEventListener('click',()=>moveCard(-1));$('#nextCard').addEventListener('click',()=>moveCard(1));$('#knownCard').addEventListener('click',()=>markCard(true));$('#unknownCard').addEventListener('click',()=>markCard(false));
+$('#completeReviewRound').addEventListener('click',completeReviewRound);
 $$('[data-quizfilter]').forEach(b=>b.addEventListener('click',()=>{quizFilter=b.dataset.quizfilter;$$('[data-quizfilter]').forEach(x=>x.classList.toggle('active',x===b));setQuizList()}));$('#prevQuiz').addEventListener('click',()=>{quizIndex=Math.max(0,quizIndex-1);renderQuiz()});$('#nextQuiz').addEventListener('click',()=>{quizIndex=Math.min(quizList.length-1,quizIndex+1);renderQuiz()});
 function openSource(page){let n=parseInt(page,10);if(!n||n<12||n>28)return;$('#modalTitle').textContent=`교재 원문 p.${n}`;$('#sourceImage').src=`assets/p${n}.jpg`;$('#sourceModal').classList.add('open')}
 $('#closeModal').addEventListener('click',()=>$('#sourceModal').classList.remove('open'));$('#sourceModal').addEventListener('click',e=>{if(e.target.id==='sourceModal')$('#sourceModal').classList.remove('open')});
-$('#resetBtn').addEventListener('click',()=>{if(confirm('이 기기에 저장된 암기·퀴즈 기록을 모두 초기화할까요?')){saved={known:[],wrong:[],answered:0,correct:0};persist();setCardList();setQuizList()}});
-renderSummary();renderComparisons();renderChanges();setCardList();setQuizList();updateStats();
+$('#resetBtn').addEventListener('click',()=>{if(confirm('이 기기에 저장된 암기·퀴즈·복습 기록을 모두 초기화할까요?')){saved={known:[],wrong:[],answered:0,correct:0};reviewProgress={};localStorage.removeItem(REVIEW_STORE);persist();setCardList();setQuizList();renderReviewDashboard();renderStudyNotes()}});
+renderSummary();renderStudyNotes();renderReviewDashboard();renderComparisons();renderChanges();setCardList();setQuizList();updateStats();
 let deferredPrompt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;$('#installBtn').hidden=false});$('#installBtn').addEventListener('click',async()=>{if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$('#installBtn').hidden=true}else alert('Safari에서는 공유 버튼 → 홈 화면에 추가를 선택하세요.');});
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 </script>
